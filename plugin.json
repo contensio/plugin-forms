@@ -1,0 +1,27 @@
+{
+    "name": "contensio/plugin-forms",
+    "label": "Form Builder",
+    "description": "Visual form builder. Create custom forms with multiple field types. Embed in any page via block type. Submissions inbox, email notifications, CSV export.",
+    "author": "Contensio",
+    "author_url": "https://contensio.com",
+    "version": "1.0.0",
+    "provider": "Contensio\\Forms\\FormsServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Forms\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^2.0"
+    },
+    "menu": [
+        {
+            "placement": "content",
+            "label": "Forms",
+            "icon": "bi-ui-checks-grid",
+            "route": "contensio-forms.admin.index",
+            "permission": "plugins.configure"
+        }
+    ],
+    "removable": true
+}
